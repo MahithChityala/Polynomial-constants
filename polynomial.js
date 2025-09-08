@@ -56,7 +56,6 @@ function lagrangeInterpolationAtZero(points, k) {
   return Math.round(result); 
 }
 
-// Main function
 function findSecret(jsonData) {
   let k = jsonData.keys.k;
   let shares = decodeShares(jsonData);
